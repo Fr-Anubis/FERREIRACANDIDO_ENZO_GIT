@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d08jc35crapxl"]
+
+[ext_resource type="Texture2D" uid="uid://dsugks2i1rvrt" path="res://Assets/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_031.png" id="1_yasar"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q12u6"]
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1463034612]
+
+[node name="PlatformIndustrial031" type="Sprite2D" parent="." unique_id=1704001506]
+texture = ExtResource("1_yasar")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1616166310]
+scale = Vector2(3.685, 3.685)
+shape = SubResource("RectangleShape2D_q12u6")
