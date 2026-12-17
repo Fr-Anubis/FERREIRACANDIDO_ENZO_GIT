@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dstbgbjpeuam7"]
+
+[ext_resource type="Texture2D" uid="uid://cy0mnunolcbgf" path="res://Assets/perso/Character_sheet.png" id="1_umsav"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slnnj"]
+atlas = ExtResource("1_umsav")
+region = Rect2(0, 0, 100, 111)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_joc8x"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slnnj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jghel"]
+size = Vector2(89, 87)
+
+[node name="Player" type="CharacterBody2D" unique_id=1209828678]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1882701310]
+scale = Vector2(1.77, 1.77)
+sprite_frames = SubResource("SpriteFrames_joc8x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1895028127]
+position = Vector2(-2.5, -11.5)
+shape = SubResource("RectangleShape2D_jghel")
