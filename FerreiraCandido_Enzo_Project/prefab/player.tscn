@@ -2,30 +2,156 @@
 
 [ext_resource type="Texture2D" uid="uid://cy0mnunolcbgf" path="res://Assets/perso/Character_sheet.png" id="1_umsav"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_slnnj"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_umsav"]
 atlas = ExtResource("1_umsav")
-region = Rect2(0, 0, 100, 111)
+region = Rect2(0, 600, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oj046"]
+atlas = ExtResource("1_umsav")
+region = Rect2(100, 600, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a1o1i"]
+atlas = ExtResource("1_umsav")
+region = Rect2(200, 600, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wowq3"]
+atlas = ExtResource("1_umsav")
+region = Rect2(300, 600, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1lk0m"]
+atlas = ExtResource("1_umsav")
+region = Rect2(400, 600, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_opt6g"]
+atlas = ExtResource("1_umsav")
+region = Rect2(0, 300, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fmpo2"]
+atlas = ExtResource("1_umsav")
+region = Rect2(100, 300, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h44ax"]
+atlas = ExtResource("1_umsav")
+region = Rect2(200, 300, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cmbin"]
+atlas = ExtResource("1_umsav")
+region = Rect2(300, 300, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qi8ca"]
+atlas = ExtResource("1_umsav")
+region = Rect2(400, 300, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ah4br"]
+atlas = ExtResource("1_umsav")
+region = Rect2(500, 300, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vsru0"]
+atlas = ExtResource("1_umsav")
+region = Rect2(600, 300, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_comai"]
+atlas = ExtResource("1_umsav")
+region = Rect2(700, 300, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bplmw"]
+atlas = ExtResource("1_umsav")
+region = Rect2(0, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iqkys"]
+atlas = ExtResource("1_umsav")
+region = Rect2(100, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yscn5"]
+atlas = ExtResource("1_umsav")
+region = Rect2(200, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5tq5p"]
+atlas = ExtResource("1_umsav")
+region = Rect2(300, 0, 100, 100)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_joc8x"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_slnnj")
+"texture": SubResource("AtlasTexture_umsav")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oj046")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a1o1i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wowq3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1lk0m")
 }],
 "loop": 1,
-"name": &"default",
-"speed": 5.0
+"name": &"idle",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_opt6g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fmpo2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h44ax")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cmbin")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qi8ca")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ah4br")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vsru0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_comai")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bplmw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iqkys")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yscn5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5tq5p")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 8.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_jghel"]
-size = Vector2(89, 87)
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_umsav"]
+radius = 22.5
+height = 64.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1209828678]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1882701310]
-scale = Vector2(1.77, 1.77)
+texture_filter = 1
+scale = Vector2(1.1, 1.1)
 sprite_frames = SubResource("SpriteFrames_joc8x")
+animation = &"jump"
+autoplay = "idle"
+frame_progress = 0.4998079
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1895028127]
-position = Vector2(-2.5, -11.5)
-shape = SubResource("RectangleShape2D_jghel")
+shape = SubResource("CapsuleShape2D_umsav")

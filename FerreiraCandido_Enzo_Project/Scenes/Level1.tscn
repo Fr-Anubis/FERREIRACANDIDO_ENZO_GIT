@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://d08jc35crapxl" path="res://prefab/plateforme1.tscn" id="2_q12u6"]
 [ext_resource type="PackedScene" uid="uid://bwytje8f4x4gr" path="res://prefab/Plateforme[Type1].tscn" id="3_joc8x"]
 [ext_resource type="PackedScene" uid="uid://dstbgbjpeuam7" path="res://prefab/player.tscn" id="4_jghel"]
+[ext_resource type="Script" uid="uid://cxwt3t82ceyc3" path="res://Scripts/Player.gd" id="5_slnnj"]
 
 [node name="Level1" type="Node2D" unique_id=10313497]
 
@@ -14,28 +15,33 @@ texture = ExtResource("1_2llne")
 offset = Vector2(65.33, 0)
 
 [node name="StaticBody2D" parent="." unique_id=1463034612 instance=ExtResource("2_q12u6")]
-position = Vector2(113, 300)
+position = Vector2(116, 470)
 
 [node name="StaticBody2D8" parent="." unique_id=1223629133 instance=ExtResource("2_q12u6")]
 position = Vector2(1039, 280)
 
 [node name="Plateforme[Type1]" parent="." unique_id=532681883 instance=ExtResource("3_joc8x")]
-position = Vector2(16, 1208)
+position = Vector2(16, 615)
 
 [node name="Plateforme[Type1]2" parent="." unique_id=718983113 instance=ExtResource("3_joc8x")]
-position = Vector2(280, 1208)
+position = Vector2(280, 615)
 
 [node name="Plateforme[Type1]3" parent="." unique_id=1144268808 instance=ExtResource("3_joc8x")]
-position = Vector2(544, 1208)
+position = Vector2(544, 615)
 
 [node name="Plateforme[Type1]4" parent="." unique_id=290155 instance=ExtResource("3_joc8x")]
-position = Vector2(808, 1208)
+position = Vector2(808, 615)
 
 [node name="Plateforme[Type1]5" parent="." unique_id=1839930235 instance=ExtResource("3_joc8x")]
-position = Vector2(1072, 1208)
+position = Vector2(1072, 615)
 
 [node name="Plateforme[Type1]6" parent="." unique_id=604618531 instance=ExtResource("3_joc8x")]
-position = Vector2(432, 1001)
+position = Vector2(443, 440.99997)
+rotation = 0.0010697421
 
 [node name="Player" parent="." unique_id=1209828678 instance=ExtResource("4_jghel")]
-position = Vector2(234, 545)
+position = Vector2(276.00003, 549)
+rotation = 0.0030944012
+scale = Vector2(1.19, 1.19)
+script = ExtResource("5_slnnj")
+jump = -600.0
