@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://d035a0qmp3tku"]
+
+[ext_resource type="Texture2D" uid="uid://dsugks2i1rvrt" path="res://Assets/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_031.png" id="1_o1gng"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q12u6"]
+size = Vector2(79.47084, 4.3419275)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1463034612]
+
+[node name="PlatformIndustrial031" type="Sprite2D" parent="." unique_id=1704001506]
+position = Vector2(8, 24)
+scale = Vector2(1, 0.22857143)
+texture = ExtResource("1_o1gng")
+
+[node name="PlatformIndustrial032" type="Sprite2D" parent="." unique_id=741285985]
+position = Vector2(80, 24)
+scale = Vector2(1, 0.22857143)
+texture = ExtResource("1_o1gng")
+
+[node name="PlatformIndustrial033" type="Sprite2D" parent="." unique_id=389260018]
+position = Vector2(152, 24)
+scale = Vector2(1, 0.22857143)
+texture = ExtResource("1_o1gng")
+
+[node name="PlatformIndustrial034" type="Sprite2D" parent="." unique_id=1013958672]
+position = Vector2(224, 24)
+scale = Vector2(1, 0.22857143)
+texture = ExtResource("1_o1gng")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1616166310]
+position = Vector2(117.57502, 24)
+scale = Vector2(3.685, 3.685)
+shape = SubResource("RectangleShape2D_q12u6")

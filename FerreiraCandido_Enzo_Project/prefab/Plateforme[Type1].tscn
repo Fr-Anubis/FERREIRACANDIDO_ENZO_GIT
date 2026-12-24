@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bwytje8f4x4gr"]
 
 [ext_resource type="Texture2D" uid="uid://dsugks2i1rvrt" path="res://Assets/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_031.png" id="1_ejgy7"]
+[ext_resource type="Texture2D" uid="uid://hcsflbixllrb" path="res://Assets/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_085.png" id="2_an8c8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_q12u6"]
 size = Vector2(72.95795, 9.4972)
@@ -60,3 +61,15 @@ position = Vector2(98.573685, 0.49211788)
 rotation = 0.002693832
 scale = Vector2(3.685, 3.685)
 shape = SubResource("RectangleShape2D_q12u6")
+
+[node name="PlatformIndustrial085" type="Sprite2D" parent="." unique_id=1005050654]
+z_index = -1
+position = Vector2(-7.999999, 41)
+scale = Vector2(0.54285717, 1)
+texture = ExtResource("2_an8c8")
+
+[node name="PlatformIndustrial086" type="Sprite2D" parent="." unique_id=1382503242]
+z_index = -1
+position = Vector2(208, 40)
+scale = Vector2(0.54285717, 1)
+texture = ExtResource("2_an8c8")

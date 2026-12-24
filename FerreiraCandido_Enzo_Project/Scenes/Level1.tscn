@@ -5,43 +5,57 @@
 [ext_resource type="PackedScene" uid="uid://bwytje8f4x4gr" path="res://prefab/Plateforme[Type1].tscn" id="3_joc8x"]
 [ext_resource type="PackedScene" uid="uid://dstbgbjpeuam7" path="res://prefab/player.tscn" id="4_jghel"]
 [ext_resource type="Script" uid="uid://cxwt3t82ceyc3" path="res://Scripts/Player.gd" id="5_slnnj"]
+[ext_resource type="PackedScene" uid="uid://d035a0qmp3tku" path="res://prefab/plateforme2.tscn" id="6_t3or0"]
 
 [node name="Level1" type="Node2D" unique_id=10313497]
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1463948414]
+z_index = -1
 position = Vector2(544, 325)
 scale = Vector2(0.295, 0.295)
 texture = ExtResource("1_2llne")
 offset = Vector2(65.33, 0)
 
 [node name="StaticBody2D" parent="." unique_id=1463034612 instance=ExtResource("2_q12u6")]
-position = Vector2(116, 470)
+position = Vector2(32, 355)
+
+[node name="StaticBody2D2" parent="." unique_id=780336684 instance=ExtResource("2_q12u6")]
+position = Vector2(326, 237)
+
+[node name="StaticBody2D3" parent="." unique_id=400254807 instance=ExtResource("2_q12u6")]
+position = Vector2(786, 235)
 
 [node name="StaticBody2D8" parent="." unique_id=1223629133 instance=ExtResource("2_q12u6")]
-position = Vector2(1039, 280)
+position = Vector2(1104, 295)
 
 [node name="Plateforme[Type1]" parent="." unique_id=532681883 instance=ExtResource("3_joc8x")]
-position = Vector2(16, 615)
+position = Vector2(-39, 610)
 
 [node name="Plateforme[Type1]2" parent="." unique_id=718983113 instance=ExtResource("3_joc8x")]
-position = Vector2(280, 615)
+position = Vector2(225, 610)
 
 [node name="Plateforme[Type1]3" parent="." unique_id=1144268808 instance=ExtResource("3_joc8x")]
-position = Vector2(544, 615)
+position = Vector2(489, 610)
 
 [node name="Plateforme[Type1]4" parent="." unique_id=290155 instance=ExtResource("3_joc8x")]
-position = Vector2(808, 615)
+position = Vector2(753, 610)
 
 [node name="Plateforme[Type1]5" parent="." unique_id=1839930235 instance=ExtResource("3_joc8x")]
-position = Vector2(1072, 615)
+position = Vector2(1017, 610)
 
 [node name="Plateforme[Type1]6" parent="." unique_id=604618531 instance=ExtResource("3_joc8x")]
-position = Vector2(443, 440.99997)
+position = Vector2(487.00006, 548)
 rotation = 0.0010697421
 
 [node name="Player" parent="." unique_id=1209828678 instance=ExtResource("4_jghel")]
-position = Vector2(276.00003, 549)
+position = Vector2(110.000046, 551.00006)
 rotation = 0.0030944012
 scale = Vector2(1.19, 1.19)
 script = ExtResource("5_slnnj")
-jump = -600.0
+jump = -500.0
+
+[node name="StaticBody2D4" parent="." unique_id=2005006027 instance=ExtResource("6_t3or0")]
+position = Vector2(99, 414)
+
+[node name="StaticBody2D5" parent="." unique_id=946914551 instance=ExtResource("6_t3or0")]
+position = Vector2(837, 413)
