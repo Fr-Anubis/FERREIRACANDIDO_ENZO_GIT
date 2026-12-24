@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dobkt28gs8j6x"]
+
+[ext_resource type="Texture2D" uid="uid://b7ngo5yubm78" path="res://Assets/kenney_platformer-pack-industrial/PNG/Default size/platformIndustrial_090.png" id="1_71m73"]
+[ext_resource type="Script" uid="uid://clsc5q4rgslub" path="res://Scripts/collectable.gd" id="1_fbftg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fbftg"]
+size = Vector2(50, 71)
+
+[node name="Recoltable" type="Area2D" unique_id=1797767915]
+script = ExtResource("1_fbftg")
+
+[node name="PlatformIndustrial090" type="Sprite2D" parent="." unique_id=248309996]
+scale = Vector2(-0.715, -0.715)
+texture = ExtResource("1_71m73")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1846733202]
+position = Vector2(0, 0.5)
+scale = Vector2(-0.715, -0.715)
+shape = SubResource("RectangleShape2D_fbftg")
