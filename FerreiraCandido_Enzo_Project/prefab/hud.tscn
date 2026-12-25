@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://kl6bspqt2ekk"]
+
+[ext_resource type="Script" uid="uid://w0ttuudd2s1y" path="res://Scripts/hud.gd" id="1_yf37i"]
+
+[node name="Hud" type="CanvasLayer" unique_id=577677262]
+script = ExtResource("1_yf37i")
+
+[node name="Control" type="Control" parent="." unique_id=1946479648]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LabelScore" type="Label" parent="Control" unique_id=1413314799]
+layout_mode = 0
+offset_right = 195.875
+offset_bottom = 82.0
+theme_override_font_sizes/font_size = 50
+text = "Score : 0"
