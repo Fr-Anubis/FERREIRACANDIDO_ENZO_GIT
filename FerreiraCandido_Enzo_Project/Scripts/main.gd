@@ -24,9 +24,10 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
-
 # My functions
 #---------------------------------------------------------------------------
 func add_score()->void:
 	score+= 1
+	if score == 3:
+		print("Victoire !")
 	new_score.emit(score)

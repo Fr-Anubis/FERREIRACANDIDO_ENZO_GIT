@@ -40,5 +40,6 @@ func spawnCollectible()->void:
 		# j'ai du l'ajouter ici afin de garder le comportement prévue j'aurais pu l'anticiper avec le %
 		add_child(item)
 		nombreActu+=1
-		print("il pleut")
+		print("item drop")
+
 	
