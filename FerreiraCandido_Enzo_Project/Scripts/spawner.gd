@@ -1,6 +1,7 @@
 extends Marker2D
 
 #---------------------------------------------------------------------------
+# tableau permettant de stocker les marker2D
 var tableauPosition: Array
 #variable permettant de récupérer le noeud parent
 @onready var timer: Timer = $Timer
@@ -35,13 +36,9 @@ func spawnCollectible()->void:
 		numberRandom = randi_range(0,6)
 		var item = collectable.instantiate()
 		item.position = tableauPosition[numberRandom].position
-		item.addValue.connect(get_parent().add_score)   # le branchement
+		item.addValue.connect(get_parent().add_score)   #suite a une erreur car l'item crée n'est plus dans l'arborescence comme prévue 
+		# j'ai du l'ajouter ici afin de garder le comportement prévue j'aurais pu l'anticiper avec le %
 		add_child(item)
 		nombreActu+=1
 		print("il pleut")
 	
-	#numberRandom = randi_range(0,6)
-	#var item = collectable.instantiate()
-	#item.position = tableauPosition[4].position
-	#add_child(item)
-	#print("il pleut")

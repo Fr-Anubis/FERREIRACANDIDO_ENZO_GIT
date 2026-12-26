@@ -49,6 +49,22 @@ position = Vector2(753, 610)
 [node name="Plateforme[Type1]5" parent="." unique_id=1839930235 instance=ExtResource("3_joc8x")]
 position = Vector2(1017, 610)
 
+[node name="Plateforme[Type1]7" parent="." unique_id=557016089 instance=ExtResource("3_joc8x")]
+position = Vector2(-18, 373)
+rotation = 1.5707964
+
+[node name="Plateforme[Type1]8" parent="." unique_id=658739577 instance=ExtResource("3_joc8x")]
+position = Vector2(-17, 110)
+rotation = 1.5707964
+
+[node name="Plateforme[Type1]9" parent="." unique_id=837015603 instance=ExtResource("3_joc8x")]
+position = Vector2(1167, 561)
+rotation = -1.5707964
+
+[node name="Plateforme[Type1]10" parent="." unique_id=1637976270 instance=ExtResource("3_joc8x")]
+position = Vector2(1168, 298)
+rotation = -1.5707964
+
 [node name="Plateforme[Type1]6" parent="." unique_id=604618531 instance=ExtResource("3_joc8x")]
 position = Vector2(487.00006, 548)
 rotation = 0.0010697421
