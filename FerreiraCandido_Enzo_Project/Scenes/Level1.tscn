@@ -8,7 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dstbgbjpeuam7" path="res://prefab/player.tscn" id="4_jghel"]
 [ext_resource type="Script" uid="uid://cxwt3t82ceyc3" path="res://Scripts/player.gd" id="5_slnnj"]
 [ext_resource type="PackedScene" uid="uid://d035a0qmp3tku" path="res://Scenes/plateforme2.tscn" id="6_t3or0"]
-[ext_resource type="PackedScene" uid="uid://dobkt28gs8j6x" path="res://prefab/recoltable.tscn" id="7_ysn8j"]
+[ext_resource type="Script" uid="uid://rw4s28scvji1" path="res://Scripts/spawner.gd" id="9_kylad"]
 
 [node name="Level1" type="Node2D" unique_id=10313497]
 script = ExtResource("1_6ll4n")
@@ -66,11 +66,32 @@ position = Vector2(99, 414)
 [node name="StaticBody2D5" parent="." unique_id=946914551 instance=ExtResource("6_t3or0")]
 position = Vector2(837, 413)
 
-[node name="Recoltable" parent="." unique_id=1797767915 instance=ExtResource("7_ysn8j")]
-position = Vector2(566, 507)
+[node name="Spawner" type="Marker2D" parent="." unique_id=1230028]
+script = ExtResource("9_kylad")
 
-[node name="Recoltable2" parent="." unique_id=1931762456 instance=ExtResource("7_ysn8j")]
-position = Vector2(185, 407)
+[node name="Timer" type="Timer" parent="Spawner" unique_id=1512520742]
+wait_time = 3.0
+autostart = true
 
-[node name="Recoltable3" parent="." unique_id=220746225 instance=ExtResource("7_ysn8j")]
-position = Vector2(784, 227)
+[node name="Node2D" type="Node2D" parent="Spawner" unique_id=574426547]
+
+[node name="Marker2D" type="Marker2D" parent="Spawner/Node2D" unique_id=556953438]
+position = Vector2(214, 392)
+
+[node name="Marker2D2" type="Marker2D" parent="Spawner/Node2D" unique_id=1079881803]
+position = Vector2(589, 500)
+
+[node name="Marker2D3" type="Marker2D" parent="Spawner/Node2D" unique_id=1930113348]
+position = Vector2(956, 381)
+
+[node name="Marker2D4" type="Marker2D" parent="Spawner/Node2D" unique_id=1632401273]
+position = Vector2(326, 210)
+
+[node name="Marker2D5" type="Marker2D" parent="Spawner/Node2D" unique_id=1721488466]
+position = Vector2(42, 546)
+
+[node name="Marker2D6" type="Marker2D" parent="Spawner/Node2D" unique_id=2033979735]
+position = Vector2(1059, 545)
+
+[node name="Marker2D7" type="Marker2D" parent="Spawner/Node2D" unique_id=1667799035]
+position = Vector2(1104, 280)

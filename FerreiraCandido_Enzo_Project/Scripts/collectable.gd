@@ -11,7 +11,7 @@ signal addValue
 func _ready() -> void:
 	#body_entered connect et emet en meme temps
 	body_entered.connect(contact)
-	addValue.connect(level_1.add_score)
+ 	#addValue.connect(level_1.add_score)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
